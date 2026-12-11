@@ -1,0 +1,20 @@
+# локальні каталоги провайдерів і модулів
+**/.terraform/*
+
+# state і його бекапи (містять секрети)
+*.tfstate
+*.tfstate.*
+
+# логи падінь
+crash.log
+crash.*.log
+
+# файли змінних із секретами (якщо такі будуть)
+*.tfvars
+*.tfvars.json
+
+# локальні override-файли
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
